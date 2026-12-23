@@ -46,14 +46,13 @@ Then open `http://localhost:8000`.
 New requests and admin actions are saved in the current browser's local storage. This is a frontend-only demonstration; data is not shared across browsers or devices.
 
 ## Screenshots
-Add screenshots of all seven pages here before submission. Suggested filenames:
-- `screenshots/01-home.png`
-- `screenshots/02-request.png`
-- `screenshots/03-track.png`
-- `screenshots/04-verify.png`
-- `screenshots/05-admin-login.png`
-- `screenshots/06-admin-applications.png`
-- `screenshots/07-admin-certificates.png`
+1.Home Page
+2.Request Certificate
+3.Track Application
+4.Verify Certificate
+5.Admin Login
+6.Admin Application
+7.Admin Certificates
 
 You can capture screenshots using your browser or device and place them in the `screenshots/` folder.
 
